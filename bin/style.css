@@ -1,0 +1,119 @@
+body{
+    background-color: #000000;
+
+}
+
+#idMain {
+  width: 90%;
+    height: fit-content;
+    padding: 20px;
+    border: none;
+    border-radius: 30px;
+    background-color: white;
+    padding-left: 2em;
+    margin: auto;
+}
+
+h2{
+    color: #ff1010;
+    -webkit-text-stroke: 1px #f68300;
+
+}
+
+input[type="submit"] {
+    margin-left: 10px;
+    color:white;
+    background: linear-gradient(to right, #fd5900, #fd0000);
+    border:none;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 5px 5px black;
+
+}
+input[type="submit"]:hover {
+    background-color: #ff3502;
+    transform: scale(1.2);
+
+}
+
+#botones{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    gap: 20px;
+
+}
+
+#botones > button {
+    background: linear-gradient(to right, #fd5900, #fd0000);
+    border:none;
+    padding: 5px;
+    border-radius: 5px;
+    color: white;
+    padding: 10px;
+    box-shadow: 5px 5px black;
+
+}
+
+#botones > button:hover {
+    transform: scale(1.2);
+
+}
+
+#estadisticas{
+    width: auto;
+    background-color: lightgrey;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 1px;
+    box-shadow: 5px 5px black;
+}
+
+#estadisticas > .contenedoresTipos{
+margin: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: white;
+    padding: 30px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between; /* Primer elemento a la izquierda, segundo a la derecha */
+    align-items: center;
+
+}
+
+.contenedorPokemon {
+    margin: 20px;
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    gap: 20px;
+}
+
+.contenedorPokemon > div {
+    background-color: #f3f3f3;
+    border: 1px solid lightgrey;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 5px 5px #000000;
+    padding-left: 40px;
+    padding-bottom: 40px;
+}
+h4{
+    color: #ff0000;
+}
+
+input, #tipo{
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 3px;
+    box-shadow: 5px 5px black;
+    margin: 10px;
+
+}
+
+#buscador{
+    text-align: center;
+    grid-column-start: 2;
+}
+

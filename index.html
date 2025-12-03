@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script defer src="bin/main.js" type="module"></script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokédex Comercio</title>
+      <link rel="stylesheet" href="bin/style.css" />
+  </head>
+  <body>
+    <main id="idMain">
+        <h2>Registrar nuevo Pokemon</h2>
+        <hr>
+      <section id="contFormulario">
+        <form id="formulario">
+          <label
+            >Nombre
+            <input id="nombre" type="text" required />
+          </label>
+          <label
+            >Tipo
+            <select id="tipo">
+              <option value="Fuego">🔥Fuego</option>
+              <option value="Agua">💧Agua</option>
+              <option value="Planta">🌻Planta</option>
+                <option value="Hada">🧚‍♀️Hada</option>
+                <option value="Fantasma">👻Fantasma</option>
+                <option value="Veneno">💀Veneno</option>
+                <option value="Siniestro">😈Siniestro</option>
+                <option value="Psiquico">🧘‍♀️Psíquico</option>
+                <option value="Dragon">🐲Dragón</option>
+                <option value="Roca">🧦Roca</option>
+                <option value="Tierra">🌎Tierra</option>
+                <option value="Lucha">🎤Lucha</option>
+                <option value="Bicho">🐛Bicho</option>
+                <option value="Normal">😐Normal</option>
+                <option value="Acero">⚙Acero</option>
+                <option value="Hielo">🍧Hielo</option>
+                <option value="Electrico">🌩Eléctrico</option>
+            </select>
+          </label>
+          <label
+            >Nivel
+            <input id="nivel" type="number" min="1" max="100" required />
+          </label>
+          <input type="submit" value="Guardar" id="botonGuardar" />
+        </form>
+      </section>
+
+      <section id="contEstadisticas">
+        <h2>Estadísticas</h2>
+          <hr>
+          <div id="estadisticas">
+
+        <article id="idContFuego" class="contenedoresTipos">
+            <aside>🔥Fuego:</aside>
+        </article>
+
+        <article id="idContAgua" class="contenedoresTipos">
+            <aside>💧Agua:</aside>
+        </article>
+
+        <article id="idContPlanta" class="contenedoresTipos">
+            <aside>🌻Planta:</aside>
+        </article>
+
+          </div>
+              <div id="botones">
+        <button id="btnGenerar">🏪 Generar Estadísticas</button>
+        <button id="btnBorrar">🗑 Borrar todos los pokemon</button>
+          </div>
+      </section>
+
+      <section >
+          <header>
+        <h2>Lista de Pokémon</h2>
+        <hr/>
+              <div style="display:grid; grid-template-columns: 1fr 1fr 1fr;">
+        <input type="text" id="buscador" placeholder="Buscar pokemon" />
+              </div>
+          </header>
+          <article id="contLista">
+
+          </article>
+      </section>
+    </main>
+  </body>
+</html>
